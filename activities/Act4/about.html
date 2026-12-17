@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+
+        <a class="logo" href="home.html">
+            print<span>pop</span>
+        </a>
+
+       
+        <nav aria-label="Main navigation">
+            <a href="home.html">Home</a>
+            <a href="products.html">Products</a>
+            <a class="active" href="about.html">About</a>
+        </nav>
+
+    </header>
+
+<main class="about-page">
+
+      
+<section class="about-story">
+
+    <div class="story-content">
+        <h2>Our Story</h2>
+
+        <p>
+            <strong>Print Pop</strong> was created to bring your ideas
+            to life through unique and personalized products. We believe
+            that everyone deserves items that reflect their own style,
+            creativity, and personality.
+        </p>
+
+        <p>
+            From customized mugs and shirts to personalized <strong>keychains,
+            accessories, gifts, and other unique items,</strong> we let customers
+            choose their preferred designs, colors, names, and styles
+            to make each product truly their own.
+        </p>
+
+        <p>
+            At Print Pop, your imagination is our inspiration.
+            <em>Customize it. Personalize it. Make it pop!</em>
+        </p>
+    </div>
+
+        <div class="founder-card">
+
+            <img
+                src="images/profile.png"
+                alt="Print Pop Founder"
+                class="founder-image"
+            >
+
+            <div class="founder-info">
+                <h3>Aiza Mae L. Datu</h3>
+                <p>Founder of Print Pop</p>
+                <span>Creativity - Quality - Personalization</span>
+            </div>
+ 
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT AND LOCATION SECTION -->
+    <section class="about-contact">
+
+        <!-- LOCATION MAP -->
+        <div class="location-section">
+            <h2>Find Us</h2>
+
+            <div class="map-container">
+                <iframe
+                    src="https://maps.google.com/maps?q=8.478954,124.637876&z=18&output=embed"
+                    title="Print Pop Location Map"
+                    loading="lazy"
+                    allowfullscreen
+                ></iframe>
+            </div>
+
+            <p class="location-address">
+                📍 67–130 Vamenta Blvd, Cagayan de Oro City, Misamis Oriental
+            </p>
+        </div>
+
+        <div class="inquiry-section">
+            <h2>Inquiries &amp; Custom Orders</h2>
+
+            <form
+                class="inquiry-form"
+                action="https://formsubmit.co/YOUR_EMAIL@example.com"
+                method="POST"
+            >
+
+                <input
+                    type="hidden"
+                    name="_subject"
+                    value="New Print Pop Inquiry"
+                >
+
+                <input
+                    type="hidden"
+                    name="_captcha"
+                    value="true"
+                >
+
+                <div class="form-row">
+                    <input
+                        type="text"
+                        name="name"
+                        placeholder="Full Name"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Email Address"
+                        required
+                    >
+                </div>
+
+                <textarea
+                    name="message"
+                    placeholder="Tell us what you want to customize..."
+                    rows="5"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Send Inquiry
+                </button>
+
+            </form>
+        </div>
+
+    </section>
+
+</main>

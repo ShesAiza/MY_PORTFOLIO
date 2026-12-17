@@ -1,0 +1,391 @@
+<!doctype html>
+<!-- Main portfolio page. Content and section links are edited here. -->
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Aiza Mae L. Datu, a second-year BSIT student from Libona, Bukidnon.">
+  <meta name="theme-color" content="#f7f5f1">
+  <title>Aiza Mae L. Datu — Portfolio</title>
+
+  <!-- External fonts and Leaflet map library. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="js/script.js" defer></script>
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Aiza portfolio home">
+      <span class="brand-mark">A</span>
+      <span class="brand-name">AIZA <span>PORTFOLIO</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">Menu</button>
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#portfolio">Activities</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode" title="Light mode">
+      <svg class="eye-icon eye-open is-active" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M2.25 12s3.5-7.1 9.75-7.1 9.75 7.1 9.75 7.1-3.5 7.1-9.75 7.1S2.25 12 2.25 12Z"></path>
+        <circle cx="12" cy="12" r="3.15"></circle>
+      </svg>
+      <svg class="eye-icon eye-closed" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M2.25 12s3.5-7.1 9.75-7.1 9.75 7.1 9.75 7.1-3.5 7.1-9.75 7.1S2.25 12 2.25 12Z"></path>
+        <path d="m3 3 18 18"></path>
+      </svg>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- Intro section -->
+    <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow intro-line"><span class="eyebrow-rule"></span> 2ND YEAR BSIT STUDENT · ASPIRING DEVELOPER</p>
+        <h1 id="hero-title">Hello, I'm <span class="serif accent">Aiza.</span></h1>
+        <p class="hero-lead">A curious Information Technology student who enjoys learning how technology can turn ideas into useful digital experiences.</p>
+        <p class="hero-description">Learning, exploring, and building my skills one activity at a time.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#portfolio">Explore my work</a>
+          <a class="text-link" href="#contact">Get in touch</a>
+        </div>
+        <p class="hero-index">LIBONA, BUKIDNON, PHILIPPINES <span>SCROLL TO EXPLORE</span></p>
+      </div>
+
+      <div class="hero-visual profile-visual" aria-label="Animated profile photo">
+        <div class="profile-stage">
+          <div class="profile-orbit profile-orbit-one" aria-hidden="true"></div>
+          <div class="profile-orbit profile-orbit-two" aria-hidden="true"></div>
+          <div class="profile-photo-frame">
+            <img id="profile-photo" class="profile-photo" src="images/profile.jpg" alt="Profile photo of Aiza Mae L. Datu">
+          </div>
+          <span class="profile-caption profile-caption-top">AIZA / 2026</span>
+          <span class="profile-caption profile-caption-bottom">LEARNING BY MAKING</span>
+          <span class="profile-floating-note">nice to meet you</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Learning, designing, building, growing">
+      <div class="ticker-track"><span>LEARNING</span><span>DESIGNING</span><span>BUILDING</span><span>GROWING</span><span>LEARNING</span><span>DESIGNING</span><span>BUILDING</span><span>GROWING</span></div>
+    </div>
+
+    <!-- About -->
+    <section class="content-section section-wrap" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / ABOUT ME</p>
+        <h2>A little <span class="serif accent">about me.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-intro reveal">
+          <p class="large-copy">I am a student who believes that every new challenge is an opportunity to learn, improve, and discover what I can create.</p>
+          <p class="about-name">- Aiza </p>
+        </div>
+        <div class="body-copy reveal">
+          <p>Hi! My name is <strong>Aiza Mae L. Datu</strong>, and I am from Purok 4, Poblacion, Libona, Bukidnon. I am currently a second-year Bachelor of Science in Information Technology (BSIT) student at Northern Bukidnon State College.</p>
+          <p>As an IT student, I am building my knowledge in computer technology, programming, and web development. I enjoy exploring how websites and applications work, trying out new tools, and learning how to solve problems through technology.</p>
+          <p>I know that becoming a skilled developer takes time and practice, so I see every school activity and project as a chance to grow. My goal is to become a capable IT professional who can create helpful, user-friendly, and meaningful digital solutions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="content-section section-wrap" id="education">
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 / EDUCATION</p>
+        <h2>My <span class="serif accent">education.</span></h2>
+      </div>
+      <div class="timeline reveal">
+        <article class="timeline-item">
+          <span class="timeline-date">CURRENT STUDENT</span>
+          <div>
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p class="muted">Northern Bukidnon State College · Tankulan, Manolo Fortich, Bukidnon</p>
+            <p>Currently in my second year of college, learning the foundations of information technology and developing my skills through class activities and projects.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-date">PREVIOUS SCHOOL</span>
+          <div>
+            <h3>Libona National High School</h3>
+            <p class="muted">Libona National High School, General Academic Strand Student, S.Y. 2024 -2025</p>
+            <p>This is where I graduated in Highschool.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+   
+    <!-- Interests -->
+    <section class="content-section section-wrap" id="interests">
+      <div class="section-heading reveal">
+        <p class="eyebrow">04 / MY JOURNEY</p>
+        <h2>Curious today. <span class="serif accent">Better tomorrow.</span></h2>
+      </div>
+      <div class="hobby-grid">
+        <article class="hobby-card reveal"><span>01</span><h3>Learning technology</h3><p>Exploring new concepts and discovering how digital tools can solve everyday problems.</p></article>
+        <article class="hobby-card reveal"><span>02</span><h3>Creating projects</h3><p>Practicing what I learn by turning lessons and ideas into small activities and projects.</p></article>
+        <article class="hobby-card reveal"><span>03</span><h3>Personal growth</h3><p>Improving step by step, staying open to feedback, and learning from challenges.</p></article>
+      </div>
+    </section>
+
+    <!-- Activities -->
+    <section class="content-section section-wrap portfolio-section" id="portfolio">
+      <div class="section-heading reveal">
+        <p class="eyebrow">05 / MY ACTIVITIES</p>
+        <h2>Things I've <span class="serif accent">worked on.</span></h2>
+        <p class="muted intro-text">A collection of class activities, practice exercises, and projects from my BSIT journey. Select any card to open the original activity in a new tab.</p>
+      </div>
+
+      <div class="project-grid" id="activity-project-grid">
+        <article class="project-card reveal">
+          <a class="project-link" href="activities/Act1/activity1.html" target="_blank" rel="noopener noreferrer" aria-label="Open Activity 1 — Personal Introduction">
+            <div class="project-art art-pink">
+              <span>ACTIVITY 01 / INTRODUCTION</span>
+              <strong>PROFILE<br>PAGE</strong>
+              <em>OPEN ACTIVITY </em>
+            </div>
+            <div class="project-meta">
+              <div><h3>Activity 1 — Personal Introduction</h3><p>A simple introduction page using headings and paragraph text.</p></div>
+              <span class="project-arrow">View</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-link" href="activities/Act2/activity2.html" target="_blank" rel="noopener noreferrer" aria-label="Open Activity 2 — Favorite K-Drama Lists">
+            <div class="project-art art-blue">
+              <span>ACTIVITY 02 / HTML LISTS</span>
+              <strong>ORDERED<br>& UNORDERED</strong>
+              <em>OPEN ACTIVITY </em>
+            </div>
+            <div class="project-meta">
+              <div><h3>Activity 2 — Favorite K-Drama Lists</h3><p>A page practicing ordered and unordered lists with favorite titles.</p></div>
+              <span class="project-arrow">View</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-link" href="activities/Act3/activity3.html" target="_blank" rel="noopener noreferrer" aria-label="Open Activity 3 — Favorites Gallery">
+            <div class="project-art art-peach">
+              <span>ACTIVITY 03 / IMAGE GALLERY</span>
+              <strong>MY<br>FAVORITES</strong>
+              <em>OPEN ACTIVITY </em>
+            </div>
+            <div class="project-meta">
+              <div><h3>Activity 3 — Favorites Gallery</h3><p>A visual table featuring favorite food, movie, drinks, tree, animals, and color.</p></div>
+              <span class="project-arrow">View</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-link" href="activities/Act4/index.html" target="_blank" rel="noopener noreferrer" aria-label="Open Activity 4 — Print Pop Custom Creations">
+            <div class="project-art art-lilac">
+              <span>ACTIVITY 04 / WEBSITE PROJECT</span>
+              <strong>PRINT<br>POP</strong>
+              <em>OPEN ACTIVITY </em>
+            </div>
+            <div class="project-meta">
+              <div><h3>Activity 4 — Print Pop Custom Creations</h3><p>A multi-page online shop concept with Home, Products, and About pages.</p></div>
+              <span class="project-arrow">View</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-link" href="activities/Activity5/activity5.html" target="_blank" rel="noopener noreferrer" aria-label="Open Activity 5 — JavaScript Alert">
+            <div class="project-art art-cream">
+              <span>ACTIVITY 05 / JAVASCRIPT DEMO</span>
+              <strong>ALERT<br>BOX</strong>
+              <em>OPEN ACTIVITY </em>
+            </div>
+            <div class="project-meta">
+              <div><h3>Activity 5 — JavaScript Alert</h3><p>A button interaction that displays a browser alert message.</p></div>
+              <span class="project-arrow">View</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-link" href="activities/Activity6/activity6.html" target="_blank" rel="noopener noreferrer" aria-label="Open Activity 6 — JavaScript Prompt">
+            <div class="project-art art-sage">
+              <span>ACTIVITY 06 / JAVASCRIPT DEMO</span>
+              <strong>PROMPT<br>MESSAGE</strong>
+              <em>OPEN ACTIVITY </em>
+            </div>
+            <div class="project-meta">
+              <div><h3>Activity 6 — JavaScript Prompt</h3><p>Uses a prompt dialog to collect a name and display a greeting.</p></div>
+              <span class="project-arrow">View</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-link" href="activities/Activity7/activity7.html" target="_blank" rel="noopener noreferrer" aria-label="Open Activity 7 — Arithmetic Operators">
+            <div class="project-art art-blue">
+              <span>ACTIVITY 07 / CALCULATOR</span>
+              <strong>ARITHMETIC<br>OPERATORS</strong>
+              <em>OPEN ACTIVITY </em>
+            </div>
+            <div class="project-meta">
+              <div><h3>Activity 7 — Arithmetic Operators</h3><p>Calculates the sum, difference, product, quotient, and remainder of two numbers.</p></div>
+              <span class="project-arrow">View</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-link" href="activities/Activity8/activity8.html" target="_blank" rel="noopener noreferrer" aria-label="Open Activity 8 — Loop Practice">
+            <div class="project-art art-pink">
+              <span>ACTIVITY 08 / LOOP EXERCISES</span>
+              <strong>FOR · WHILE<br>DO-WHILE</strong>
+              <em>OPEN ACTIVITY </em>
+            </div>
+            <div class="project-meta">
+              <div><h3>Activity 8 — Loop Practice</h3><p>Demonstrates for, while, and do-while loops with user-entered text.</p></div>
+              <span class="project-arrow">View</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-link" href="activities/Activity9/activity9.html" target="_blank" rel="noopener noreferrer" aria-label="Open Activity 9 — Random Number Generator">
+            <div class="project-art art-cream">
+              <span>ACTIVITY 09 / RANDOMIZER</span>
+              <strong>RANDOM<br>NUMBER</strong>
+              <em>OPEN ACTIVITY </em>
+            </div>
+            <div class="project-meta">
+              <div><h3>Activity 9 — Random Number Generator</h3><p>Generates a random number from 1 to 100 and can reset the display.</p></div>
+              <span class="project-arrow">View</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-link" href="activities/Activity10/activity10.html" target="_blank" rel="noopener noreferrer" aria-label="Open Activity 10 — HTML DOM Events">
+            <div class="project-art art-sage">
+              <span>ACTIVITY 10 / DOM EVENTS</span>
+              <strong>MOUSE<br>EVENTS</strong>
+              <em>OPEN ACTIVITY </em>
+            </div>
+            <div class="project-meta">
+              <div><h3>Activity 10 — HTML DOM Events</h3><p>Compares onmousemove, onmouseenter, and onmouseover interactions.</p></div>
+              <span class="project-arrow">View</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-link" href="activities/Activity11/activity11.html" target="_blank" rel="noopener noreferrer" aria-label="Open Activity 11 — Random Name Picker">
+            <div class="project-art art-lilac">
+              <span>ACTIVITY 11 / ARRAY ACTIVITY</span>
+              <strong>NAME<br>PICKER</strong>
+              <em>OPEN ACTIVITY </em>
+            </div>
+            <div class="project-meta">
+              <div><h3>Activity 11 — Random Name Picker</h3><p>Picks one random name from a list entered with commas or new lines.</p></div>
+              <span class="project-arrow">View</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-link" href="activities/API-Integration/index.html" target="_blank" rel="noopener noreferrer" aria-label="Open API Integration — User Directory">
+            <div class="project-art art-peach">
+              <span>ACTIVITY 12 / API INTEGRATION</span>
+              <strong>USER<br>DIRECTORY</strong>
+              <em>OPEN ACTIVITY </em>
+            </div>
+            <div class="project-meta">
+              <div><h3>API Integration — User Directory</h3><p>Loads sample user information from an external API and displays the results.</p></div>
+              <span class="project-arrow">View</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-link" href="activities/API-Location/index.html" target="_blank" rel="noopener noreferrer" aria-label="Open API Location — Interactive Map">
+            <div class="project-art art-blue">
+              <span>ACTIVITY 13 / LEAFLET MAP</span>
+              <strong>LOCATION<br>FINDER</strong>
+              <em>OPEN ACTIVITY </em>
+            </div>
+            <div class="project-meta">
+              <div><h3>API Location — Interactive Map</h3><p>A searchable map with pinned locations and controls, built with Leaflet and OpenStreetMap.</p></div>
+              <span class="project-arrow">View</span>
+            </div>
+          </a>
+        </article>
+      </div>
+      <p class="portfolio-note reveal">These are my submitted class activities and practice projects. Some activities may need an internet connection or their missing original assets to display exactly as intended.</p>
+      <a class="text-link github-repo-link" href="https://github.com/ShesAiza/MY_PORTFOLIO" target="_blank" rel="noopener noreferrer">View my GitHub repository</a>
+    </section>
+
+    <!-- Contact details and map -->
+    <section class="contact-section section-wrap" id="contact">
+      <div class="contact-copy reveal">
+        <p class="eyebrow">06 / CONTACT</p>
+        <h2>Let's connect and <span class="serif accent">create.</span></h2>
+        <p class="muted">Have a question, an idea, or an opportunity to collaborate? Feel free to reach out through email or GitHub.</p>
+
+        <div class="contact-detail">
+          <span class="contact-label">EMAIL</span>
+          <a class="contact-value contact-social-link" id="contact-email-link" href="mailto:">
+            <svg class="social-icon email-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M3.2 5.5h17.6c.7 0 1.2.5 1.2 1.2v10.6c0 .7-.5 1.2-1.2 1.2H3.2c-.7 0-1.2-.5-1.2-1.2V6.7c0-.7.5-1.2 1.2-1.2Z"></path>
+              <path d="m3 6.5 9 7 9-7" class="social-icon-cutout"></path>
+            </svg>
+            <span id="contact-email-text">20250441@nbsc.edu.ph</span>
+          </a>
+        </div>
+        <div class="contact-detail">
+          <span class="contact-label">GITHUB</span>
+          <a class="contact-value contact-social-link" id="contact-github-link" href="https://github.com/ShesAiza" target="_blank" rel="noopener noreferrer">
+            <svg class="social-icon github-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .71 2.63.5 3.27.38.1-.72.39-1.22.7-1.5-2.47-.28-5.07-1.24-5.07-5.51 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.28-2.6 5.22-5.08 5.5.4.35.75 1.02.75 2.06v3.05c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"></path>
+            </svg>
+            <span id="contact-github-text">github.com/ShesAiza</span>
+          </a>
+        </div>
+        <div class="contact-detail">
+          <span class="contact-label">LOCATION</span>
+          <p class="contact-value">Purok 4, Poblacion, Libona, Bukidnon, Philippines</p>
+        </div>
+      </div>
+
+      <form id="contact-form" class="contact-form reveal">
+        <label for="contact-name">Your name</label>
+        <input id="contact-name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="contact-sender-email">Your email</label>
+        <input id="contact-sender-email" name="email" type="email" placeholder="name@example.com" required>
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+        <button class="button button-dark" type="submit">Prepare email</button>
+        <p class="form-note" id="form-note">The contact address is managed in js/config.js.</p>
+      </form>
+
+      <div class="contact-map-wrap">
+        <div class="map-heading">
+          <div>
+            <p class="eyebrow">FIND THE PLACES AROUND ME</p>
+            <h3>My <span class="serif accent">location map.</span></h3>
+          </div>
+          <p class="map-note">13 locations · Home pin is approximate</p>
+        </div>
+        <div id="contact-map" role="region" aria-label="Interactive Leaflet map showing Aiza's approximate home area, NBSC, and nearby community places"></div>
+        <p class="map-disclaimer">The Home marker is placed near the Poblacion barangay reference point, not at an exact house address. Public place pins are approximate map coordinates and may need checking before travel.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">AIZA <span>— PORTFOLIO</span></a>
+    <span>© <span data-year></span> Aiza Mae L. Datu. All rights reserved.</span>
+    <a class="back-top" href="#home">Back to top</a>
+  </footer>
+</body>
+</html>
