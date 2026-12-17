@@ -1,0 +1,545 @@
+
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description" content="Portfolio of Aiza Mae L. Datu, a second-year BSIT student from Libona, Bukidnon.">
+  <meta name="theme-color" content="#f7f5f1">
+
+  <title>Aiza Mae L. Datu — Activities</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+
+  <!-- Leaflet Map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- JavaScript -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="scroll-progress" aria-hidden="true">
+    <span id="scroll-progress-bar"></span>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+
+    <a class="brand" href="home.html#home" aria-label="Aiza portfolio home">
+      <span class="brand-mark">A</span>
+
+      <span class="brand-name">
+        AIZA
+        <span>PORTFOLIO</span>
+      </span>
+    </a>
+
+    <button class="menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="main-navigation">
+      Menu
+    </button>
+
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+      <a href="index.html#home">Home</a>
+      <a href="#portfolio" class="active" aria-current="page">Portfolio</a>
+      <a href="contact.html#contact">Contact</a>
+    </nav>
+
+    <!-- DARK / LIGHT MODE -->
+    <button class="theme-toggle"
+      type="button"
+      aria-pressed="false"
+      aria-label="Switch to dark mode"
+      title="Light mode">
+
+      <svg class="eye-icon eye-open is-active"
+        viewBox="0 0 24 24"
+        aria-hidden="true"
+        focusable="false">
+
+        <path d="M2.25 12s3.5-7.1 9.75-7.1 9.75 7.1 9.75 7.1-3.5 7.1-9.75 7.1S2.25 12 2.25 12Z"></path>
+        <circle cx="12" cy="12" r="3.15"></circle>
+      </svg>
+
+      <svg class="eye-icon eye-closed"
+        viewBox="0 0 24 24"
+        aria-hidden="true"
+        focusable="false">
+
+        <path d="M2.25 12s3.5-7.1 9.75-7.1 9.75 7.1 9.75 7.1-3.5 7.1-9.75 7.1S2.25 12 2.25 12Z"></path>
+        <path d="m3 3 18 18"></path>
+      </svg>
+
+    </button>
+
+  </header>
+
+  <main id="main">
+
+    <!-- ACTIVITIES -->
+    <section class="content-section section-wrap portfolio-section"
+      id="portfolio">
+
+      <div class="section-heading reveal">
+
+        <p class="eyebrow">05 / MY ACTIVITIES</p>
+
+        <h2>
+          Things I've <span class="serif accent">worked on.</span>
+        </h2>
+
+        <p class="muted intro-text">
+          A collection of class activities, practice exercises, and projects
+          from my BSIT journey. Select any card to open the original activity
+          in a new tab.
+        </p>
+
+      </div>
+
+      <div class="project-grid" id="activity-project-grid">
+
+        <!-- ACTIVITY 1 -->
+        <article class="project-card reveal">
+
+          <a class="project-link"
+            href="activities/Act1/activity1.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Activity 1 — Personal Introduction">
+
+            <div class="project-art art-pink">
+              <span>ACTIVITY 01 / INTRODUCTION</span>
+              <strong>PROFILE<br>PAGE</strong>
+              <em>OPEN ACTIVITY</em>
+            </div>
+
+            <div class="project-meta">
+              <div>
+                <h3>Activity 1 — Personal Introduction</h3>
+                <p>A simple introduction page using headings and paragraph text.</p>
+              </div>
+
+              <span class="project-arrow">View</span>
+            </div>
+
+          </a>
+
+        </article>
+
+        <!-- ACTIVITY 2 -->
+        <article class="project-card reveal">
+
+          <a class="project-link"
+            href="activities/Act2/activity2.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Activity 2 — Favorite K-Drama Lists">
+
+            <div class="project-art art-blue">
+              <span>ACTIVITY 02 / HTML LISTS</span>
+              <strong>ORDERED<br>&amp; UNORDERED</strong>
+              <em>OPEN ACTIVITY</em>
+            </div>
+
+            <div class="project-meta">
+              <div>
+                <h3>Activity 2 — Favorite K-Drama Lists</h3>
+                <p>A page practicing ordered and unordered lists with favorite titles.</p>
+              </div>
+
+              <span class="project-arrow">View</span>
+            </div>
+
+          </a>
+
+        </article>
+
+        <!-- ACTIVITY 3 -->
+        <article class="project-card reveal">
+
+          <a class="project-link"
+            href="activities/Act3/activity3.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Activity 3 — Favorites Gallery">
+
+            <div class="project-art art-peach">
+              <span>ACTIVITY 03 / IMAGE GALLERY</span>
+              <strong>MY<br>FAVORITES</strong>
+              <em>OPEN ACTIVITY</em>
+            </div>
+
+            <div class="project-meta">
+              <div>
+                <h3>Activity 3 — Favorites Gallery</h3>
+                <p>A visual table featuring favorite food, movie, drinks, tree, animals, and color.</p>
+              </div>
+
+              <span class="project-arrow">View</span>
+            </div>
+
+          </a>
+
+        </article>
+
+        <!-- ACTIVITY 4 -->
+        <article class="project-card reveal">
+
+          <a class="project-link"
+            href="activities/Act4/index.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Activity 4 — Print Pop Custom Creations">
+
+            <div class="project-art art-lilac">
+              <span>ACTIVITY 04 / WEBSITE PROJECT</span>
+              <strong>PRINT<br>POP</strong>
+              <em>OPEN ACTIVITY</em>
+            </div>
+
+            <div class="project-meta">
+              <div>
+                <h3>Activity 4 — Print Pop Custom Creations</h3>
+                <p>A multi-page online shop concept with Home, Products, and About pages.</p>
+              </div>
+
+              <span class="project-arrow">View</span>
+            </div>
+
+          </a>
+
+        </article>
+
+        <!-- ACTIVITY 5 -->
+        <article class="project-card reveal">
+
+          <a class="project-link"
+            href="activities/Activity5/activity5.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Activity 5 — JavaScript Alert">
+
+            <div class="project-art art-cream">
+              <span>ACTIVITY 05 / JAVASCRIPT DEMO</span>
+              <strong>ALERT<br>BOX</strong>
+              <em>OPEN ACTIVITY</em>
+            </div>
+
+            <div class="project-meta">
+              <div>
+                <h3>Activity 5 — JavaScript Alert</h3>
+                <p>A button interaction that displays a browser alert message.</p>
+              </div>
+
+              <span class="project-arrow">View</span>
+            </div>
+
+          </a>
+
+        </article>
+
+        <!-- ACTIVITY 6 -->
+        <article class="project-card reveal">
+
+          <a class="project-link"
+            href="activities/Activity6/activity6.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Activity 6 — JavaScript Prompt">
+
+            <div class="project-art art-sage">
+              <span>ACTIVITY 06 / JAVASCRIPT DEMO</span>
+              <strong>PROMPT<br>MESSAGE</strong>
+              <em>OPEN ACTIVITY</em>
+            </div>
+
+            <div class="project-meta">
+              <div>
+                <h3>Activity 6 — JavaScript Prompt</h3>
+                <p>Uses a prompt dialog to collect a name and display a greeting.</p>
+              </div>
+
+              <span class="project-arrow">View</span>
+            </div>
+
+          </a>
+
+        </article>
+
+        <!-- ACTIVITY 7 -->
+        <article class="project-card reveal">
+
+          <a class="project-link"
+            href="activities/Activity7/activity7.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Activity 7 — Arithmetic Operators">
+
+            <div class="project-art art-blue">
+              <span>ACTIVITY 07 / CALCULATOR</span>
+              <strong>ARITHMETIC<br>OPERATORS</strong>
+              <em>OPEN ACTIVITY</em>
+            </div>
+
+            <div class="project-meta">
+              <div>
+                <h3>Activity 7 — Arithmetic Operators</h3>
+                <p>Calculates the sum, difference, product, quotient, and remainder of two numbers.</p>
+              </div>
+
+              <span class="project-arrow">View</span>
+            </div>
+
+          </a>
+
+        </article>
+
+        <!-- ACTIVITY 8 -->
+        <article class="project-card reveal">
+
+          <a class="project-link"
+            href="activities/Activity8/activity8.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Activity 8 — Loop Practice">
+
+            <div class="project-art art-pink">
+              <span>ACTIVITY 08 / LOOP EXERCISES</span>
+              <strong>FOR · WHILE<br>DO-WHILE</strong>
+              <em>OPEN ACTIVITY</em>
+            </div>
+
+            <div class="project-meta">
+              <div>
+                <h3>Activity 8 — Loop Practice</h3>
+                <p>Demonstrates for, while, and do-while loops with user-entered text.</p>
+              </div>
+
+              <span class="project-arrow">View</span>
+            </div>
+
+          </a>
+
+        </article>
+
+        <!-- ACTIVITY 9 -->
+        <article class="project-card reveal">
+
+          <a class="project-link"
+            href="activities/Activity9/activity9.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Activity 9 — Random Number Generator">
+
+            <div class="project-art art-cream">
+              <span>ACTIVITY 09 / RANDOMIZER</span>
+              <strong>RANDOM<br>NUMBER</strong>
+              <em>OPEN ACTIVITY</em>
+            </div>
+
+            <div class="project-meta">
+              <div>
+                <h3>Activity 9 — Random Number Generator</h3>
+                <p>Generates a random number from 1 to 100 and can reset the display.</p>
+              </div>
+
+              <span class="project-arrow">View</span>
+            </div>
+
+          </a>
+
+        </article>
+
+        <!-- ACTIVITY 10 -->
+        <article class="project-card reveal">
+
+          <a class="project-link"
+            href="activities/Activity10/activity10.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Activity 10 — HTML DOM Events">
+
+            <div class="project-art art-sage">
+              <span>ACTIVITY 10 / DOM EVENTS</span>
+              <strong>MOUSE<br>EVENTS</strong>
+              <em>OPEN ACTIVITY</em>
+            </div>
+
+            <div class="project-meta">
+              <div>
+                <h3>Activity 10 — HTML DOM Events</h3>
+                <p>Compares onmousemove, onmouseenter, and onmouseover interactions.</p>
+              </div>
+
+              <span class="project-arrow">View</span>
+            </div>
+
+          </a>
+
+        </article>
+
+        <!-- ACTIVITY 11 -->
+        <article class="project-card reveal">
+
+          <a class="project-link"
+            href="activities/Activity11/activity11.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Activity 11 — Random Name Picker">
+
+            <div class="project-art art-lilac">
+              <span>ACTIVITY 11 / ARRAY ACTIVITY</span>
+              <strong>NAME<br>PICKER</strong>
+              <em>OPEN ACTIVITY</em>
+            </div>
+
+            <div class="project-meta">
+              <div>
+                <h3>Activity 11 — Random Name Picker</h3>
+                <p>Picks one random name from a list entered with commas or new lines.</p>
+              </div>
+
+              <span class="project-arrow">View</span>
+            </div>
+
+          </a>
+
+        </article>
+
+        <!-- API INTEGRATION -->
+        <article class="project-card reveal">
+
+          <a class="project-link"
+            href="activities/API-Integration/index.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open API Integration — User Directory">
+
+            <div class="project-art art-peach">
+              <span>ACTIVITY 12 / API INTEGRATION</span>
+              <strong>USER<br>DIRECTORY</strong>
+              <em>OPEN ACTIVITY</em>
+            </div>
+
+            <div class="project-meta">
+              <div>
+                <h3>API Integration — User Directory</h3>
+                <p>Loads sample user information from an external API and displays the results.</p>
+              </div>
+
+              <span class="project-arrow">View</span>
+            </div>
+
+          </a>
+
+        </article>
+
+        <!-- API LOCATION -->
+        <article class="project-card reveal">
+
+          <a class="project-link"
+            href="activities/API-Location/index.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open API Location — Interactive Map">
+
+            <div class="project-art art-blue">
+              <span>ACTIVITY 13 / LEAFLET MAP</span>
+              <strong>LOCATION<br>FINDER</strong>
+              <em>OPEN ACTIVITY</em>
+            </div>
+
+            <div class="project-meta">
+              <div>
+                <h3>API Location — Interactive Map</h3>
+                <p>A searchable map with pinned locations and controls, built with Leaflet and OpenStreetMap.</p>
+              </div>
+
+              <span class="project-arrow">View</span>
+            </div>
+
+          </a>
+
+        </article>
+
+        <!-- MODE MATCH -->
+        <article class="project-card reveal">
+
+          <a class="project-link"
+            href="activities/final-project-Datu-Libago/app.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Mode Match elective website">
+
+            <div class="project-art art-pink">
+              <span>ACTIVITY ELECTIVE WEBSITE</span>
+              <strong>MODE<br>MATCH</strong>
+              <em>OPEN ACTIVITY</em>
+            </div>
+
+            <div class="project-meta">
+              <div>
+                <h3>MODE MATCH ELECTIVE PROJECT WEB</h3>
+                <p>A website about clothes and accessories.</p>
+              </div>
+
+              <span class="project-arrow">View</span>
+            </div>
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <!-- PROJECT NOTE -->
+      <p class="portfolio-note reveal">
+        These are my submitted class activities and practice projects.
+        Some activities may need an internet connection or their missing
+        original assets to display exactly as intended.
+      </p>
+
+      <!-- GITHUB -->
+      <a class="text-link github-repo-link"
+        href="https://github.com/ShesAiza/MY_PORTFOLIO"
+        target="_blank"
+        rel="noopener noreferrer">
+        View my GitHub repository
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <a class="footer-brand" href="home.html#home">
+      AIZA <span>— PORTFOLIO</span>
+    </a>
+
+    <span>
+      © <span data-year></span> Aiza Mae L. Datu. All rights reserved.
+    </span>
+
+    <a class="back-top" href="#main">Back to top</a>
+
+  </footer>
+
+</body>
+</html>
